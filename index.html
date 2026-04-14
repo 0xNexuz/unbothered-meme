@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>$UNBOTHERED | The Capybara Coin</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@500;700&family=Quicksand:wght@500;700&display=swap');
+
+        :root {
+            --bg-color: #729656; /* Chill sage green */
+            --card-bg: #fdfaf6; /* Warm off-white */
+            --border-color: #1a2e35; /* Heavy navy border */
+            --primary-accent: #ff8b94; /* Relaxed pink */
+            --secondary-accent: #f8d568; /* Sun-baked yellow */
+            --marquee-bg: #1a2e35;
+            --marquee-text: #fdfaf6;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            font-family: 'Quicksand', sans-serif;
+            color: var(--border-color);
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3 {
+            font-family: 'Fredoka', sans-serif;
+            color: var(--border-color);
+            margin-top: 0;
+        }
+
+        h1 {
+            font-size: 3rem;
+            color: var(--primary-accent);
+            text-shadow: 3px 3px 0px var(--border-color);
+            margin-bottom: 10px;
+        }
+
+        p {
+            font-size: 1.1rem;
+            line-height: 1.6;
+            font-weight: 500;
+        }
+
+        /* --- MARQUEE TICKER --- */
+        .marquee-container {
+            width: 100%;
+            background-color: var(--marquee-bg);
+            color: var(--marquee-text);
+            padding: 15px 0;
+            border-bottom: 4px solid var(--border-color);
+            overflow: hidden;
+            white-space: nowrap;
+            display: flex;
+            font-family: 'Fredoka', sans-serif;
+            font-size: 1.5rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .marquee-content {
+            display: inline-block;
+            animation: scroll 15s linear infinite;
+        }
+
+        @keyframes scroll {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+
+        /* --- NAV PILL --- */
+        .nav-pill {
+            background-color: var(--card-bg);
+            border: 4px solid var(--border-color);
+            border-radius: 50px;
+            padding: 12px 40px;
+            margin: 30px 20px;
+            display: flex;
+            gap: 30px;
+            box-shadow: 6px 6px 0px var(--border-color);
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .nav-pill a {
+            text-decoration: none;
+            color: var(--border-color);
+            font-weight: 700;
+            font-size: 1rem;
+            text-transform: uppercase;
+            transition: transform 0.1s;
+        }
+
+        .nav-pill a:hover {
+            transform: translateY(-2px);
+            color: var(--primary-accent);
+        }
+
+        /* --- BRUTALIST CARDS --- */
+        .meme-card {
+            background-color: var(--card-bg);
+            border: 4px solid var(--border-color);
+            border-radius: 20px;
+            padding: 40px;
+            max-width: 600px;
+            margin: 20px;
+            box-shadow: 10px 10px 0px var(--border-color);
+            text-align: center;
+            position: relative;
+        }
+
+        /* --- CA BOX --- */
+        .ca-box {
+            background-color: var(--secondary-accent);
+            border: 3px solid var(--border-color);
+            border-radius: 12px;
+            padding: 15px;
+            font-size: 0.9rem;
+            font-weight: 700;
+            cursor: pointer;
+            margin-top: 30px;
+            word-wrap: break-word;
+            transition: transform 0.1s;
+        }
+
+        .ca-box:active {
+            transform: translate(2px, 2px);
+            box-shadow: none;
+        }
+
+        /* --- GRID LAYOUT --- */
+        .grid-container {
+            display: flex;
+            gap: 30px;
+            justify-content: center;
+            flex-wrap: wrap;
+            max-width: 1000px;
+            margin: 20px;
+        }
+
+        .small-card {
+            flex: 1;
+            min-width: 250px;
+            padding: 30px;
+        }
+
+        /* --- CHART CONTAINER --- */
+        .chart-container {
+            width: 100%;
+            max-width: 900px;
+            margin: 40px 20px;
+            border: 4px solid var(--border-color);
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 10px 10px 0px var(--border-color);
+            background: var(--card-bg);
+        }
+
+        .chart-container iframe {
+            width: 100%;
+            height: 500px;
+            border: none;
+            display: block;
+        }
+
+        /* Placeholder image styles */
+        .mascot-placeholder {
+            width: 150px;
+            height: 150px;
+            background-color: var(--primary-accent);
+            border: 4px solid var(--border-color);
+            border-radius: 50%;
+            margin: 0 auto 20px auto;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            color: var(--card-bg);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="marquee-container">
+        <div class="marquee-content">
+            $UNBOTHERED • STAY CHILL • ZERO STRESS • $UNBOTHERED • STAY CHILL • ZERO STRESS • $UNBOTHERED • STAY CHILL • ZERO STRESS • $UNBOTHERED • STAY CHILL • ZERO STRESS • 
+        </div>
+    </div>
+
+    <div class="nav-pill">
+        <a href="#">Twitter</a>
+        <a href="#">Telegram</a>
+        <a href="#">Dexscreener</a>
+        <a href="#">Pump.fun</a>
+    </div>
+
+   <img src="capybara.png" alt="Unbothered Capybara" style="width: 250px; margin-bottom: -10px; position: relative; z-index: 10; display: block; margin-left: auto; margin-right: auto;">
+        </div>
+        
+        <h1>Pure Apathy.</h1>
+        <p>We looked at the charts, saw the red candles, and simply went back to sleep. Panic selling requires way too much energy.</p>
+        
+        <div class="ca-box" onclick="navigator.clipboard.writeText('7N1...[YOUR_SOLANA_CA]...pump'); alert('CA Copied to clipboard! Stay chill.');">
+            CA: 7N1...[YOUR_SOLANA_CA]...pump (Click to Copy)
+        </div>
+    </div>
+
+    <div class="grid-container">
+        <div class="meme-card small-card">
+            <h2>1 Billion</h2>
+            <p>Total Supply. Plenty of room for everyone to just sit quietly.</p>
+        </div>
+        <div class="meme-card small-card">
+            <h2>0% Tax</h2>
+            <p>Because doing math is almost as exhausting as pretending to care.</p>
+        </div>
+    </div>
+
+    <div class="chart-container">
+        <iframe src="https://dexscreener.com/solana/placeholder?embed=1&theme=light&trades=0&info=0"></iframe>
+    </div>
+
+</body>
+</html>
